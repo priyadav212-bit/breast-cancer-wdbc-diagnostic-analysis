@@ -43,15 +43,9 @@ analysis/    wdbc_analysis.py, model_results.csv, statistical_tests.csv,
 dashboards/  [Excel workbook], [Power BI file or screenshots], wdbc_dashboard.html
 ```
 
-## How to run
-```
-pip install pandas numpy scipy scikit-learn matplotlib seaborn
-python analysis/wdbc_analysis.py
-```
-Open `wdbc_analysis.py` first and edit the `DATA` and `OUT` paths in the CONFIG block at the top so they point to your own folders. The same block lets you reuse the workflow on another diagnostic dataset.
 
 ## Tools
-Python (pandas, scipy, scikit-learn, matplotlib, seaborn), Excel (Power Query, tables, conditional formatting, charts), [Power BI].
+Excel (Power Query, tables, conditional formatting, charts), [Power BI].
 
 ## Author
 Priyanka Yadav, life sciences and molecular diagnostics professional (MSc Medical Microbiology). [LinkedIn link]
